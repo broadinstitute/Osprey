@@ -1,4 +1,4 @@
-# Osprey
+# Osprey imputation software
 
 Osprey is software for phasing or imputing copy number variants using SNP genotypes.
 
